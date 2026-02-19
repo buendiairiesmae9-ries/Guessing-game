@@ -1,0 +1,106 @@
+
+100%
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Guessing Game</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 40px;
+        background-color: #f98fe0;
+        transition: background-color 0.5s ease;
+    }
+
+    .container {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        width: 450px;
+        margin: auto;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        color: #700652;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        margin-bottom: 10px;
+        color: #bd12bd;
+        margin-bottom: 30px;
+    }
+    input {
+        padding: 10px;
+        width: 80%;
+        margin-top: 10px;
+        font-size: 16px;
+    }
+
+    input:focus {
+        outline: none;
+        border: 2px solid #b144eb;
+    }
+
+    button {
+    padding: 15px 20px;
+    margin-top: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #56043f;
+    background-color: #f3f8c8;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+button:hover {
+    background-color: #5c0543;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+    
+
+    #message {
+        margin-top: 20px;
+        font-weight: bold;
+        color: #300824;
+    }
+
+    #attempts {
+        margin-top: 10px;
+        color: #470638;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Word Guessing Game 🤔</h1>
+    <h2> Guess the Thai Bl Actor</h2>
+    <p id="Name">IRIES C. BUENDIA BSIT-2D </p>
+    <p id="hint"></p>
+
+    <input type="text" id="guessInput" placeholder="Enter your guess 🤔">
+    <br>
+    <button id="guessBtn">Guess</button>
+    <button id="restartBtn">Restart</button>
+
+    <p id="message"></p>
+    <p id="attempts"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
